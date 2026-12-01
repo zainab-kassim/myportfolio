@@ -139,7 +139,7 @@ export default function HeroSection() {
                 {link.label}
               </a>
             ))}
-            <a href="https://docs.google.com/document/d/e/2PACX-1vRDf8_gUodTKks8jOF_vg_att4iF2cZI7TF7-p1uZ3VgGC3itqaeD6auqvXJgG_06RBJtq4ZoD-YLe0/pub" target='_blank' rel='noopener noreferrer' className='ml-1 flex items-center gap-1 rounded-full bg-[#262626] hover:bg-[#2f2f2f] text-white font-medium px-4 sm:px-5 py-2 sm:py-2.5 border border-white/15 shadow-[3px_3px_0_rgba(0,0,0,0.55)] transition-colors duration-300'>
+            <a href="https://docs.google.com/document/d/1U___7qbuqtXxQc_s8k3aCEcFkJJrZ2O0gmLZpOfB7UA/edit?usp=sharing" target='_blank' rel='noopener noreferrer' className='ml-1 flex items-center gap-1 rounded-full bg-[#262626] hover:bg-[#2f2f2f] text-white font-medium px-4 sm:px-5 py-2 sm:py-2.5 border border-white/15 shadow-[3px_3px_0_rgba(0,0,0,0.55)] transition-colors duration-300'>
               Resume <span aria-hidden='true'>↗</span>
             </a>
           </div>
